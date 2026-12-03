@@ -4,7 +4,7 @@ jobs:
     docker:
       - image: cimg/base:stable
     steps:
-      - run: echo "V19 live test ok"
+      - run: echo "V19 live test failure"; exit 1
 workflows:
   v19-live:
     jobs:
